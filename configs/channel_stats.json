@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-11-29T17:14:59.315084",
+  "timestamp": "2026-11-29T23:24:16.294891",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_free_conf",
       "enabled": true,
       "metrics": {
         "total_configs": 19,
-        "valid_configs": 8,
-        "unique_configs": 8,
-        "avg_response_time": 0.69,
+        "valid_configs": 13,
+        "unique_configs": 13,
+        "avg_response_time": 0.36,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 84.49,
-        "last_success": "2026-11-29T17:13:35.060995"
+        "overall_score": 91.56,
+        "last_success": "2026-11-29T23:22:56.263365"
       }
     },
     {
@@ -61,14 +61,14 @@
       "url": "https://t.me/s/v2rayngvpn",
       "enabled": true,
       "metrics": {
-        "total_configs": 52,
-        "valid_configs": 18,
-        "unique_configs": 17,
-        "avg_response_time": 0.56,
+        "total_configs": 43,
+        "valid_configs": 11,
+        "unique_configs": 11,
+        "avg_response_time": 0.38,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 81.43,
-        "last_success": "2026-11-29T17:14:11.488243"
+        "overall_score": 80.83,
+        "last_success": "2026-11-29T23:23:30.957041"
       }
     },
     {
@@ -134,11 +134,11 @@
         "total_configs": 19,
         "valid_configs": 15,
         "unique_configs": 15,
-        "avg_response_time": 0.52,
+        "avg_response_time": 0.33,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 93.96,
-        "last_success": "2026-11-29T17:14:59.313421"
+        "overall_score": 94.24,
+        "last_success": "2026-11-29T23:24:16.293260"
       }
     }
   ]
