@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-05T20:59:19.072295",
+  "timestamp": "2026-12-06T02:01:15.708257",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_free_conf",
       "enabled": true,
       "metrics": {
-        "total_configs": 19,
+        "total_configs": 20,
         "valid_configs": 12,
         "unique_configs": 12,
-        "avg_response_time": 0.55,
+        "avg_response_time": 0.59,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 89.97,
-        "last_success": "2026-12-05T20:57:55.344352"
+        "overall_score": 89.12,
+        "last_success": "2026-12-06T01:59:51.433033"
       }
     },
     {
@@ -64,11 +64,11 @@
         "total_configs": 68,
         "valid_configs": 32,
         "unique_configs": 6,
-        "avg_response_time": 0.55,
+        "avg_response_time": 0.6,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 65.63,
-        "last_success": "2026-12-05T20:58:31.288948"
+        "overall_score": 65.56,
+        "last_success": "2026-12-06T02:00:27.680008"
       }
     },
     {
@@ -134,11 +134,11 @@
         "total_configs": 19,
         "valid_configs": 15,
         "unique_configs": 15,
-        "avg_response_time": 0.5,
+        "avg_response_time": 0.58,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 93.99,
-        "last_success": "2026-12-05T20:59:19.070579"
+        "overall_score": 93.86,
+        "last_success": "2026-12-06T02:01:15.707030"
       }
     }
   ]
